@@ -42,7 +42,7 @@ To install this icon theme in Zed:
 
 | Language | Dark Theme | Light Theme | File Extensions |
 |----------|------------|-------------|-----------------|
-| **C/C++** | ![C](icons/CFile_16x_color_inverse.svg) ![C++](icons/CPP_16x_inverse.svg) | ![C](icons/CFile_16x_color.svg) ![C++](icons/CPP_16x.svg) | `.c`, `.cpp`, `.cxx`, `.cc`, `.h`, `.hpp` |
+| **C/C++** | ![C](icons/CFile_16x_color_inverse.svg) ![C++](icons/CPP_16x_inverse.svg) | ![C](icons/CFile_16x_color.svg) ![C++](icons/CPP_16x.svg) | `.c`, `.cpp`, `.cxx`, `.cc`, `.h`, `.hpp`, `.hh` |
 | **C#** | ![C#](icons/CS_16x_inverse.svg) | ![C#](icons/CS_16x.svg) | `.cs`, `.csx` |
 | **Rust** | ![Rust](icons/RustFile_16x_inverse.svg) | ![Rust](icons/RustFile_16x.svg) | `.rs` |
 | **Python** | ![Python](icons/PY_16x_inverse.svg) | ![Python](icons/PY_16x.svg) | `.py`, `.pyw`, `.pyi` |
